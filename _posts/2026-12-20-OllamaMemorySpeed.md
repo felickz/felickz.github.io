@@ -3,6 +3,8 @@ layout: post
 title: "I almost spent $268 on RAM before checking Task Manager"
 date: 2026-12-20 20:45:00 -0500
 categories: Dev
+thumbnail: /assets/art/ram.webp
+summary: "One BIOS change took my RAM from 2133 to 2667 MT/s. How much faster was Ollama?"
 ---
 
 I had a $267.96 kit of DDR4 pulled up on Amazon and a pretty simple question for Codex. How many seconds would buying this stuff actually save me when generating code locally?

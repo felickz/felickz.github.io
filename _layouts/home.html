@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<div class="hero">
+  <img src="{{ '/assets/art/sunset.webp' | relative_url }}" width="2172" height="724" fetchpriority="high" alt="">
+  <div class="wrap">
+    <h1>{{ site.title | escape }}</h1>
+    <p>Tech, electronics, and life.</p>
+  </div>
+</div>
+
+<section class="wrap latest" aria-labelledby="posts">
+  {{ content }}
+  <div class="list-header">
+    <h2 id="posts">{{ page.list_title | default: 'Latest posts' | escape }}</h2>
+    {% if site.categories.size > 1 %}
+      <div class="filters" role="group" aria-label="Filter by category" hidden>
+        <button type="button" aria-pressed="true" value="">All</button>
+        {% assign categories = site.categories | sort %}
+        {% for category in categories %}
+          <button type="button" aria-pressed="false" value="{{ category[0] | escape }}">{{ category[0] | escape }}</button>
+        {% endfor %}
+      </div>
+      <span class="sr-only" role="status" id="post-count"></span>
+    {% endif %}
+  </div>
+  <ul class="post-list">
+    {% for post in site.posts %}
+      <li data-categories="{{ post.categories | jsonify | escape }}">
+        <a class="post-link" href="{{ post.url | relative_url }}" aria-labelledby="post-{{ forloop.index }}">
+          <img src="{{ post.thumbnail | default: '/assets/art/computer.webp' | relative_url }}" alt="" width="452" height="280" {% if forloop.index > 3 %}loading="lazy"{% endif %}>
+          <div>
+            {% include post-meta.html post=post %}
+            <h3 id="post-{{ forloop.index }}">{{ post.title | escape }}</h3>
+            {% if post.summary %}<p>{{ post.summary | escape }}</p>{% endif %}
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" width="22" height="22">
+            <path d="M4 12h16m-7-7 7 7-7 7"/>
+          </svg>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

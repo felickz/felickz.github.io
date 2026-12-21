@@ -4,6 +4,8 @@ title:  "Service History for 2013 Tesla Model S"
 date:   2019-09-25 22:02:00 -0500
 tags: Tesla ModelS Service Warranty
 categories: Tesla
+thumbnail: /assets/art/model-s.webp
+summary: "I bought a used Model S sight unseen. Here’s what the two-year warranty covered and what came next."
 ---
 
 # Background

@@ -4,6 +4,8 @@ title:  "Service History for 2016 Tesla Model X"
 date:   2022-04-29 10:02:00 -0500
 tags: Tesla ModelX Service Warranty
 categories: Tesla
+thumbnail: /assets/art/model-x.webp
+summary: "My Model X hit 146,685 miles. Here’s what broke and how much the repairs cost."
 ---
 
 When the parking brake started screeching on the right, I recognized the sound. I'd heard it on the left, too. I dug out the invoices and found that Tesla replaced the two calipers five months and 10,055 miles apart.

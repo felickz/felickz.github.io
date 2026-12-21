@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="post h-entry">
+  <header class="post-header">
+    <a class="all-posts" href="{{ '/' | relative_url }}#posts">← All posts</a>
+    {% include post-meta.html post=page %}
+    <h1 class="post-title p-name" id="{{ page.title | slugify }}">{{ page.title | escape }}</h1>
+    {% if page.author %}<p class="p-author">{{ page.author | escape }}</p>{% endif %}
+  </header>
+  <div class="post-content e-content">{{ content }}</div>
+  <a class="all-posts" href="{{ '/' | relative_url }}#posts">← All posts</a>
+  {% if site.disqus.shortname %}{% include disqus_comments.html %}{% endif %}
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>

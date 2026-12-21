@@ -4,6 +4,8 @@ title:  "Microsoft Feedback UserVoice Migration"
 date:   2022-02-08 23:00:00 -0500
 tags: Microsoft Azure UserVoice Feedback
 categories: Dev
+thumbnail: /assets/art/feedback.webp
+summary: "I followed more than 60 ideas on UserVoice. Here’s how I tracked them down after Microsoft moved its feedback site."
 ---
 
 # Microsoft Feedback Migration off of UserVoice

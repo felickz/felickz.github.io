@@ -1,0 +1,41 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <svg aria-hidden="true" width="29" height="24" viewBox="0 0 29 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m3 4 8 8-8 8M16 20h10"/>
+      </svg>
+      {{ site.github_username | default: site.title | escape }}
+    </a>
+    <nav aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      {% for item in site.pages %}
+        {% if item.title and item.url != '/' and item.nav != false %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+        {% endif %}
+      {% endfor %}
+    </nav>
+    <div class="tools">
+      {% if site.github_username %}
+        <a href="https://github.com/{{ site.github_username | cgi_escape }}" aria-label="GitHub" title="GitHub">
+          <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><use href="{{ '/assets/minima-social-icons.svg#github' | relative_url }}"/></svg>
+        </a>
+      {% endif %}
+      <a href="{{ '/feed.xml' | relative_url }}" aria-label="RSS feed" title="RSS feed">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="icon">
+          <circle cx="5" cy="19" r="1.2" fill="currentColor"/>
+          <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+        </svg>
+      </a>
+      <button id="theme-toggle" type="button" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="icon sun">
+          <circle cx="12" cy="12" r="4.25"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
+        </svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="icon moon">
+          <path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>

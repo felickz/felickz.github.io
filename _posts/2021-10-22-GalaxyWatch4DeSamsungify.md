@@ -4,6 +4,8 @@ title:  "Removing the Samsung from your Wear OS Watch"
 date:   2021-10-22 23:00:00 -0500
 tags: WearOS Samsung Google Galaxy Pixel
 categories: Tech
+thumbnail: /assets/art/watch.webp
+summary: "How close I got to a Pixel Watch by swapping in Google apps on my Galaxy Watch 4."
 ---
 
 ## Jonesin for that Pixel Watch?

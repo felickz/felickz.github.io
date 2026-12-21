@@ -4,6 +4,8 @@ title:  "HP Spectre Blown Speakers"
 date:   2022-01-01 23:00:00 -0500
 tags: DIY HP-Spectre BUILD
 categories: DIY
+thumbnail: /assets/art/speakers.webp
+summary: "The speakers on my Spectre x360 sounded blown. A quick battery disconnect fixed the crackling."
 ---
 
 ## HP Spectre x360 blown speakers?

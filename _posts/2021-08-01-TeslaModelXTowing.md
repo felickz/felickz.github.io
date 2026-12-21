@@ -4,6 +4,8 @@ title:  "PopUp Camper Towing with a 2016 Tesla Model X"
 date:   2021-08-01 21:27:10 -0500
 tags: Tesla Towing Camping ModelX Jayco Teslafi
 category: Tesla
+thumbnail: /assets/art/camper.webp
+summary: "How wheel size, route, and weather affected my range on two camping trips."
 ---
 
 ![Pull-Through-Supercharger-Middletown-DE](/assets/img/2021-08-01-22-03-41.png)

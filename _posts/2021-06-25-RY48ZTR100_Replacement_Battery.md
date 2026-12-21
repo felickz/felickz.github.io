@@ -4,6 +4,8 @@ title:  "Ryobi Electric 100ah Zero Turn Mower RY48ZTR100 Replacement Batteries"
 date:   2021-07-15 23:45:10 -0500
 tags: Ryobi Mower Electric Battery DIY
 categories: DIY
+thumbnail: /assets/art/mower.webp
+summary: "Two videos walk through removing and replacing the batteries, with specs for the original and replacement packs."
 ---
 
 ## Videos

@@ -4,6 +4,8 @@ title:  "Microsoft Guy Goes Mac"
 date:   2022-04-01 23:00:00 -0500
 tags: Apple Microsoft
 categories: Dev
+thumbnail: /assets/art/mac.webp
+summary: "My first weeks with an M1 MacBook, a Windows keyboard, and three monitors."
 ---
 
 # First Impressions

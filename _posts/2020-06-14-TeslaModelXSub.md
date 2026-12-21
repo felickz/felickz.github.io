@@ -4,6 +4,8 @@ title:  "Subwoofer replacement in 2016 Tesla Model X"
 date:   2020-06-14 22:02:00 -0500
 tags: Tesla ModelX Audio Subwoofer Rockford-Fosgate Punch
 categories: Tesla
+thumbnail: /assets/art/subwoofer.webp
+summary: "A video of the subwoofer swap and the 8-inch Rockford Fosgate speaker I used."
 ---
 
 

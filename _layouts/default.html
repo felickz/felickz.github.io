@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' | escape }}">
+  {% include head.html %}
+  <body>
+    {% include header.html %}
+    <main id="main">{{ content }}</main>
+    {% include footer.html %}
+  </body>
+</html>
