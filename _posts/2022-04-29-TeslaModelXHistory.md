@@ -6,254 +6,225 @@ tags: Tesla ModelX Service Warranty
 categories: Tesla
 ---
 
-NOTE: this blog is a work in progress!
+When the parking brake started screeching on the right, I recognized the sound. I'd heard it on the left, too. I dug out the invoices and found that Tesla replaced the two calipers five months and 10,055 miles apart.
 
-# Tesla Used warranty
+I've been keeping this log of what went wrong on my 2016 Model X, what Tesla did about it and what showed up on the bill. The latest entry is from **October 2026 at 146,685 miles**. Where I have the numbers, I've included what my extended warranty provider, XCare, approved for reimbursement.
 
-* 4/6/2020
-   * 3rd row seatbelts not retracting fully
-	* Broken FWD latch covers
-		 * Correction: Cover - Lower Latch - Door - Rear - LH (Remove & Replace)
-			* LOWER LATCH COVER(1054149-00-G) 1.0
-		  * Correction: Cover - Lower Latch - Door - Rear - RH (Remove & Replace)
-			* LOWER LATCH COVER(1054149-00-G) 1.0
-	* Passenger door slow to open, loud long motor sound
-		 * Hello, we have replaced a regulator in your passenger front door. 
-	* (NOT UNDER WARRANTY) Replaced FWD switches to new version
-		Removed and replaced both falcon door switches to the update style as per customer approval.
-		 * Correction: Switch - Rear Door - Door Mounted - LH (Remove & Replace) 
-		113.75
-		FALCON DOOR SW R SATIN(1080487-00-A) 1.0 36.00 36.00 0.00 36.00
-		Parts Subtotal 36.00
-		 * Correction: Switch - Rear Door - Door Mounted - RH (Remove & Replace) Price
-		113.75
-		FALCON DOOR SW R SATIN(1080487-00-A) 1.0 36.00 36.00 0.00 36.00
-		Parts Subtotal 36.00
-		 * Pay Type: Customer Pay 299.50
-			§ Total Parts Amount 72.00
-			§ Total Labor Amount 227.50
+[During the Tesla used warranty](#tesla-used-warranty) · [After the warranty](#outside-of-tesla-used-warranty) · [Invoice totals](#invoice-totals)
 
-* 7/10/2020
-	* AC Issues / Loud Fan when drive completes
-		 *  Correction: Wire - Electrical Harness (Does Not Include Access Labor) (Repair)
-* 8/24-9/11/2020
-	* FWD Roof Glass Crack
-		 * Description Of Work Amount (USD)
-           ```
-            Concern: Customer states: Right falcon wing door shows obstacle detected warning when opening only slightly most of 
-            the time. Other times it would open normally but would never fully extend. After last attempt to open from the outside 
-            handle, the top door glass interfered with roof and cracked.
-            Verified customer concern. Identified RH rear door aft hinge spring dislodged. Replaced both RH rear door hinge springs, 
-            spine applique carrier, spine applique, RH rear door primary seal & RH rear door upper glass. Performed RH rear door 
-            adjustment for proper fitment of replacement roof glass. Performed water leak test & verified no water ingress at RH rear 
-            door. Performed test drive & verified no wind noise from RH rear door. Performed function check & verified proper 
-            operation of RH rear door. 
-	         ```
-		 * Correction: Applique - Spine - Center (Remove & Replace)
-		 	* ASY CARRIER MX CENTER SPINE APPLIQUE, RH (1054830-99-F)
-			* Dow BetaSeal Express(1048645-00-A) 1.0
-        	* RWK, MX CENTER SPINE APPLIQUE ASSY(1041361-S0-A)         
-         	* NUT,HX,SEMS,M6,[8],G0109(1009946-00-A) 10.0
-         * Correction: Rear Door Spring - Rear - RH - Pair (Remove & Replace)
-			* SPRING - REAR DOOR COUNTERBALANCE RH (1047581-00-D)
-			* SPRING - REAR DOOR COUNTERBALANCE LH (1047580-00-D)
-			* RWK, REAR DOOR PRIMARY SEAL,RH(1032470-75-C) 1.0
-		 * Correction: Door Glass Assembly - Rear - Upper - RH (Remove & Replace)
-         	* RR DOOR ROOF GLASS ASY, RH(1034903-00-P) 1.0
-		 * Correction: Rear Door Adjustment - Severe
-		 * Correction: Test To Confirm Water Ingress No Longer Present
-		 * Correction: Perform Validation Test Drive
+## Tesla used warranty
 
+### April 6, 2020 — Falcon Wing Door switches and latch covers
 
-* 11/10/2021
-	*  Correction: Control Arm - Upper - Front - Pair (Remove and Replace)
-	 * Correction: Hub - Front - LH (Remove & Replace)
-	 * Correction: Hub - Front - RH (Remove & Replace)
-	 * Correction: Halfshaft - Front Drive Unit - LH (1st Generation) (Remove and Replace)
-	 * Correction: Halfshaft - Front Drive Unit - RH (1st Generation) (Remove and Replace)
-	 * Correction: Link - Fore - Lower - Front - LH (Includes Alignment Check) (Remove & Replace)
-	 * Grease L & R front halfshafts
-	 * Replace bash plate
+The third-row seat belts weren't retracting all the way, both Falcon Wing Doors had broken lower latch covers, and the front passenger door opened slowly with a long, loud motor noise. Tesla replaced both latch covers (`1054149-00-G`) and the front passenger door regulator.
 
-* 11/22/2021
-	 * Correction: 3 Way Coolant Valve - Radiator Bypass (Remove & Replace)
-	 * Correction: 4 Way Coolant Valve - Radiator Bypass (Remove & Replace)
-	
-* 12/17/2021
-	 * Correction: Seal - Axle - Front Drive Unit - LH (1st Generation) (Includes Alignment Check)(Remove & Replace)
+While it was in, I paid to upgrade both Falcon Wing Door switches to the newer satin style (`1080487-00-A`). The upgrade was outside warranty.
 
-* 04/04/2022
-	* 12v battery replace
-	* Seat belt adjustment
-	* (NOT UNDER WARRANTY) 
-		* MCU2 + Tuner upgrade
-    	* FR brakes / rotors
-	    * Parking brake pad
+<div style="overflow-x: auto" markdown="1">
 
-* 08/16/2022
-   * Correction: Door - Charge Port (Remove & Replace)
-       * ASSYY, MOTORIZED CHARGEPORT DOOR, SAE(1038548-00-I)
+| Switch | Parts | Labor | Subtotal |
+|:---|---:|---:|---:|
+| Left | $36.00 | $113.75 | $149.75 |
+| Right | $36.00 | $113.75 | $149.75 |
+| **Both** | **$72.00** | **$227.50** | **$299.50** |
 
-* 11/28/2022
-   * BMS_w035 vehicle may not restart message
-      * Correction: Drive Unit - Rear - Large (Includes Alignment Check) (Remove & Replace)
-	  	* ASY,P-TRAIN,RMN,MDLS,SPORT,CMC,HS(1025598-00-T)
-		* NUT PLATE, M14(1014378-00-A) 2.00
-		* BOLT HF M14X2.00X50 DP [10.9] ZNAL-W(1009169-00-A)		
-		* ASY,HV COVER,INVERTER(1003783-00-B)
-	  * HV Rapid Splitter Vehicle Side (Remove & Replace)
-	  	* HV,RAPIDSPLITTER ASSY,MX,V3(1507386-25-C)
-		* HV HARN,RPD SPLTR-LDU,MX,MS2(1507386-02-A)
-		* HV HARN,GEN3 CHGR-RPD SPLTR,MX(1063800-10-C)
-		* BACK SEAL,DCS,50MM,CBL SIDE(1059316-00-C)
-		* KEY,PRS INSLVE,50MM,BLK,B-(1057707-00-B)
-		* SHLD CONT,PRS IN SLVE,DCS,50MM(1057706-00-A)
-		* KEY,PRS IN SLVE,50MM,RED,B+(1057705-00-B)
-	  * Correction: Coolant Heater - Electric - Battery (Remove & Replace)
-	  	* MDL X, THERM SYS,ELEC BATT HEATER(1048941-00-F)
+</div>
 
-* 12/08/2022
-	*  Recall - Replace Steering Rack Housing Bolts, Model X
-		* STEEL BOLT FOR BOSCH STEERING GEAR (SET OF 5) (1500015-00-A)
-	* Vehicle coolant low
-		* Determined there was a large air bubble within the coolant system which set off the low coolant alert. Vacuum filling the coolant reservoir along with 5+ coolant purges has pushed the air from the system.
-	* Won't charge. Red light (6 flashes) on wall charger V2
-		*  Found 1 ground going to the charger was slightly loose which caused an intermittent charging concern. Re secured ground screw and fully charged vehicle.
+Here's how I read the five numbers I copied from the parts line, using the headings on my later Tesla invoices. **1.0** is the quantity. At **$36.00** each, the price for that line was **$36.00**. The **$0.00** was the price adjustment, leaving a parts subtotal of **$36.00**. Tesla listed labor separately under each repair.
 
-* 04/12/2023
-   * Suspension Noise and Tracking issues
-	  * Correction: Link - Suspension - Rear - Upper - LH (Remove and Replace)
-         * BOLT HF M12X1.75X70 [10.9]-U-G720(2007078)
-      	 * NUT,HF,M12X1.75, [10],ZNNI,PTM.(1111545-00-A)
-      	 * BOLT HF M12X75 PC109(1043053-00-A)
-      	 * RR UPPER LINK ASSY(1027421-00-E)
-	   * Correction: Link - Suspension - Rear - Upper - RH (Remove & Replace)
-		 	* BOLT HF M12X1.75X70 [10.9]-U-G720(2007078)
-		 	* RR UPPER LINK ASSY(1027421-00-E)
-	   * Correction: Toe Link Assembly - Rear - RH (Remove & Replace)
-         	* RR SUSP TOE LINK ASSY(1021420-00-B)
-	   * Correction: Toe Link Assembly - Rear - LH (Remove & Replace)
-		   * WASHER FL M12X45X2.5 [10]- G720(2007077)
-		   * BOLT HF M12X1.75X90 [10.9]-U-G720(2007064)
-		   * NUT HFPT M12x1.75 [10]-ZnNi(2007063-00-B)
-		   * RR SUSP TOE LINK ASSY(1021420-00-B)
- 	   * Correction: Integral Link - Rear - LH (Remove & Replace)
-	       * RR INTEGRAL LINK ASSY(1027441-00-A)
-       * Correction: Integral Link - Rear - RH (Remove & Replace)
-		   * BOLT HF M12X1.75X70 [10.9]-U-G720(2007078)
-		   * RR INTEGRAL LINK ASSY(1027441-00-A)
-	   * Correction: Control Arm - Upper - Front - Pair (Remove and Replace)
-		   * FRONT UPPER CONTROL ARM ASSEMBLY RIGHT HAND(1027327-00-F)
-		   * FRONT UPPER CONTROL ARM ASSEMBLY LEFT HAND(1027322-00-F)
-		   * NUT HF M10X1.50 [10] ZNAL-W(1004351-00-A)
-		   * BLT BTNHD M10X1.50X57 [10.9] ZNAL-W(1004350-00-A)
-		* Correction: Sensor - Ride Height - Rear - LH (Remove & Replace)
-			* AIR SUSPENSION HEIGHT SENSOR ASSEMBLY - REAR LEFT HAND(1027971-00-A)
-			* NUT,HEX,M6,1.0,STL,ZINCFLAKE,SL(1006799-00-B)
-		* Correction: Sensor - Ride Height - Rear - RH (Remove & Replace)
-			* AIR SUSPENSION HEIGHT SENSOR ASSEMBLY - REAR RIGHT HAND(1027976-00-A)
-			* NUT,HEX,M6,1.0,STL,ZINCFLAKE,SL(1006799-00-B)
-		* Correction: Links - Front Suspension - Lower - Aft - LH/RH (Remove & Replace)
-			* BOLT H CAM M14X2.00X114 [10.9]-G720(2007106)
-			* WASHER, NORDLOCK,15.2X30.7X3.4(1033093-00-A)
-			* FR SUSP AFT LINK ASSY(1027351-00-E)
-			* NUT HF M14X1.50 [10] ZNNI NL INSERT(1004358-00-C)
-		* Correction: Links - Fore - Lower - Front - LH/RH (Remove & Replace)
-			* FORE LINK ASSEMBLY,RIGHT HAND(1620346-00-B)
-			* FORE LINK ASSEMBLY,LEFT HAND(1620341-00-B)
-			* WASHER, NORDLOCK,15.2X30.7X3.4(1033093-00-A)
-			* NUT HF M14X1.50 [10] ZNNI NL INSERT(1004358-00-C)
+### July 10, 2020 — A/C and a loud fan
 
-* 08/03/2023
-	* Suspension Noise when turning 
-		* Correction: Subframe Assembly - Front (1st Generation) (Remove and Replace) - Remove and Replace 
-			* BOLT(2007111) 2.00 
-			* BOLT,HF,M12X150,ZNFL,NOTCH,MAT(1058584- 00-A) 2.00 
-			* ASSY, FR SUBF, MX(1027516-00-E) 1.00 
-			* BOLT HF M14X2.00X50 DP [10.9] ZNAL-W(1009169-00-A) 
-		* Correction: Steering Rack (Remove & Replace) - Remove and Replace 
-			* NUT HF M10X1.25 PC10 PTP COLORED(2007090-00- C) 2.00 
-			* LEFT HAND DRIVE STEERING GEAR W/ 1.00 0.00 
-			* STEEL BOLTS + WAX(1467673-00-A) 
-			* BOLT HF M14x78 PC109(1051424-00-A) 2.00 
-			* BOLT HF M8x50 PC109 MAT(1046838-00-A) 2.00 
-			* NUT HF M14X1.50 [10] ZNNI NL INSERT(1004358-00-C) 4.00 
-			* NUT HFPT M14-2.00 [10] ZnNi-W(1004356- 00-B)
-		* Correction: Four Wheel Alignment Check and Adjust 
-	* AC blows warm 
-		* Correction: Wire - Electrical Harness (Does Not Include Access Labor) (Repair) 
-	* Trunk Tie Down broken
-		* Correction: Bracket - Trunk Load Floor - RH (Remove and Replace) - Remove and Replace 
-			* ASSY TRUNK TIE DOWN(1061158-00-B)
+The A/C was acting up and the fan was loud at the end of a drive. Tesla repaired the wiring harness.
 
-* 11/03/2023
-	* Rattle or Squeak - Loud squeaky/creaking/rubbing noise when changingsteering angle ( not related to braking). 
-		* Correction: Front Suspension Noise Diagnosis
-		* Correction: Panel - Aero Shield - Front (Remove & Install) - Remove and Install
-		* Correction: Adjustment: Exterior Trim
+### August 24–September 11, 2020 — Cracked Falcon Wing Door roof glass
 
-* 11/16/2023
-	* Squeaking/clicking noise from front suspension while turning
-		* Correction: Stabilizer Bar - Front (Remove & Replace) - Remove and Replace
-			* BOLT,HF,M12X150,ZNFL,NOTCH,MAT(1058584- 00-A) 2.00
-			* WASHER, NORDLOCK, 15.2X30.7X3.4(1033093-00-A) 4.00 
-			* FR STABAR ASSY 25MM(1027386-00-A) 1.00
-			* NUT HF M14X1.50 [10] ZNNI NL INSERT(1004358-00-C) 4.00
-			* NUT HFPT M14-2.00 [10] ZnNi-W(1004356-00- B) 2.00
+The right Falcon Wing Door kept detecting an obstacle and stopping just a few inches up. Even on a good day it wouldn't open all the way. Then I tried opening it from the outside and the glass hit the roof and cracked.
 
-# Outside of Tesla Used warranty
+The rear hinge spring had popped out of place. Tesla replaced both springs on that door, the upper glass and seal, and the center roof trim and carrier. They adjusted the door, checked for leaks and wind noise, and verified it opened correctly.
 
-* 3/4/2024
-	*  As per service action replaced the HV battery fuse. Programmed new fuse to the vehicle and verified the alert cleared. 
-		* Correction: Fuse - Pyrotechnic - HV Battery 2.0 (Remove & Replace) - Remove and Replace 
-			* DISCONNECT,PYROTECHNIC,CUR POWERED,2000A(1111313-00-F) 1.00
-	* Exterior Trim - Replace front right fender garnish
-		* Correction: Garnish - Fender - Front - RH (Remove & Replace) - Remove and Replace
-			* FENDER GARNISH FRONT RIGHT HAND(1035289-00-P) 1.00
-	* MCU_w005 "Brake fluid low" has shown up sporadically since last service
-		* Found the harness rubbed the air suspension tank and grounded out.
-		* Correction: Wiper Module (LHD) (Remove & Replace) - Remove and Replace 
+* Roof glass `1034903-00-P`, primary seal `1032470-75-C`, springs `1047581-00-D` and `1047580-00-D`
+* Center spine trim `1041361-S0-A`, carrier `1054830-99-F`, adhesive `1048645-00-A` and 10 nuts (`1009946-00-A`)
 
-* 6/12/2024
-	* Correction: Four Wheel Alignment - Check and Adjust
-	* Correction: Integral Link - Rear - LH	(Remove & Replace)
-	* Correction: Integral Link - Rear - RH (Remove & Replace)
-	* Correction: Hub - Front - LH (Remove & Replace) 
-	* Correction: Knuckle - Suspension - Front - LH (Remove & Replace) 
-	* Correction: Control Arm - Upper - Front - LH (Includes Alignment Check) (Remove & Replace )
-	* Correction: Link - Fore - Lower - Front - LH (Remove & Replace) 
-	* Correction: Link - Front Suspension - Lower - Aft - LH (Remove & Replace)
-	* Correction: Air Spring Module - Front - LH (Remove & Replace)
-	* Correction: Toe Link Assembly - Rear - RH (Remove & Replace)
+### November 10, 2021 — Front suspension and axles
 
-* 4/22/2025
+Tesla replaced both front upper control arms, both front hubs, both front halfshafts, the left front lower fore link and the bash plate. They also greased the front halfshafts.
 
-  * Concern: Customer states: Door Handles & Latches - Funk won't open. Pull latch under bumper
-doesn't help Dash says frunk is open
-Repair Notes: Verified customer concern. When attempting to open front trunk through emergency
-release cables, primary was very difficult to move. Was eventually able to get the front trunk open
-with the emergency release cable. Inspected and found cables from release mechanism to latch
-were corroded and sticking. Replaced release mechanism. Reassembled and verified proper
-operation. Concern no longer present.
-    * Correction: Actuator - Latch - Hood -
-Primary (Remove & Replace) -
-Remove and Replace
-    * HOOD LATCH
-RELEASE
-ASSEMBLY(1057991-
-00-F)
+### November 22, 2021 — Coolant valves
 
-* 7/18/2025
-  * Concern: Customer states: Windshield Wipers - Wiper interference with hood. Paint is worn off
-wiper assembly where rubbing on hood.
-Repair Notes: Verified customer concern. Removed passenger side wiper arm assembly to
-inspect. Found bearing in pivot mechanism on wiper arm, failed, causing the wiper arm to lift up
-and contact the hood. Bearing is not available separately. Replaced wiper arm assembly.After
-replacement, verified proper operation. Concern no longer present.
-    * Correction: Wiper Arm - RH (Remove
-& Replace) - Remove and Replace
-    * WIPER ARM AND
-BLADE ASSEMBLY -
-PASSENGER - LEFT
-HAND DRIVE(1046670-
-00-C)
+Tesla replaced the three-way and four-way radiator bypass valves.
+
+### December 17, 2021 — Front drive unit
+
+Tesla replaced the left axle seal on the front drive unit. The job included an alignment check.
+
+### April 4, 2022 — Battery, seat belt, infotainment and brakes
+
+Tesla replaced the 12-volt battery and adjusted a seat belt. I paid separately for the MCU2 infotainment and tuner upgrade, front brakes and rotors, and a parking brake pad.
+
+### August 16, 2022 — Charge port door
+
+Tesla replaced the motorized charge port door (`1038548-00-I`).
+
+### November 28, 2022 — “Vehicle may not restart”
+
+The warning was `BMS_w035`. Tesla replaced the rear drive unit, the high-voltage splitter and associated wiring, and the electric battery coolant heater.
+
+* Remanufactured rear drive unit `1025598-00-T`, inverter cover `1003783-00-B`, nut plates `1014378-00-A` and bolt `1009169-00-A`
+* Rapid splitter `1507386-25-C`, drive unit harness `1507386-02-A` and charger harness `1063800-10-C`
+* Cable seal `1059316-00-C`, black and red keys `1057707-00-B` and `1057705-00-B`, and shield contact `1057706-00-A`
+* Battery coolant heater `1048941-00-F`
+
+### December 8, 2022 — Steering recall, low coolant and six red flashes
+
+* **Steering rack recall.** Tesla replaced the housing bolts with a set of five steel bolts (`1500015-00-A`).
+* **Low coolant.** A large air bubble triggered the warning. It took a vacuum fill and at least five purge cycles to get the air out.
+* **Wouldn't charge.** My Gen 2 Wall Connector flashed red six times. Tesla found a slightly loose ground connection at the charger, tightened it and fully charged the car.
+
+### April 12, 2023 — Suspension clunks and tracking problems
+
+The front end clunked and I had to fight the wheel to keep the car going straight. Tesla replaced the following parts on **both sides**.
+
+<div style="overflow-x: auto" markdown="1">
+
+| Front | Rear |
+|:---|:---|
+| Upper control arms (left `1027322-00-F`, right `1027327-00-F`) | Upper links (`1027421-00-E`) |
+| Lower fore links (left `1620341-00-B`, right `1620346-00-B`) | Toe links (`1021420-00-B`) |
+| Lower aft links (`1027351-00-E`) | Integral links (`1027441-00-A`) |
+| | Ride height sensors (left `1027971-00-A`, right `1027976-00-A`) |
+
+</div>
+
+The estimate listed the suspension work and alignment under “Used Car Repair.” The $1,938.60 estimate was for four tires, installation and tax. I left it out of the totals below because I don't have a final invoice for that visit.
+
+<details markdown="1">
+<summary>April suspension hardware and part numbers</summary>
+
+* Rear upper and integral links — bolts `2007078` and `1043053-00-A`, nut `1111545-00-A`
+* Rear toe links — washer `2007077`, bolt `2007064`, nut `2007063-00-B`
+* Front upper control arms — nut `1004351-00-A`, bolt `1004350-00-A`
+* Ride height sensors — nut `1006799-00-B`
+* Front lower links — cam bolt `2007106`, washer `1033093-00-A`, nut `1004358-00-C`
+
+</details>
+
+### August 3, 2023 — Noise when turning, warm A/C and a broken tie-down
+
+Tesla replaced the front subframe (`1027516-00-E`) and steering rack (`1467673-00-A`), then did a four-wheel alignment. They also repaired the wiring harness for the A/C and replaced the right trunk tie-down (`1061158-00-B`).
+
+### November 3, 2023 — Still squeaking when turning
+
+I could hear a loud creak as I turned the wheel, even when I wasn't braking. Tesla checked the front suspension, removed and reinstalled the front aero shield, and adjusted the exterior trim.
+
+### November 16, 2023 — Front stabilizer bar
+
+The front end was still squeaking and clicking on turns. Tesla replaced the 25 mm front stabilizer bar (`1027386-00-A`).
+
+<details markdown="1">
+<summary>Subframe, steering rack and stabilizer bar hardware</summary>
+
+* August subframe — two `2007111` bolts, two `1058584-00-A` bolts and `1009169-00-A`
+* August steering rack — two nuts (`2007090-00-C`), two bolts each of `1051424-00-A` and `1046838-00-A`, four nuts (`1004358-00-C`) and nut `1004356-00-B`
+* November stabilizer bar — two bolts (`1058584-00-A`), four washers (`1033093-00-A`), four nuts (`1004358-00-C`) and two nuts (`1004356-00-B`)
+
+</details>
+
+## Outside of Tesla used warranty
+
+### March 4, 2024 — Battery fuse, fender trim and a brake fluid alert
+
+* Tesla replaced and programmed the high-voltage battery's pyrotechnic fuse (`1111313-00-F`) as a service action. The alert cleared.
+* They replaced the right front fender trim (`1035289-00-P`).
+* The intermittent `MCU_w005` “Brake fluid low” warning turned out to be a wiring issue. The harness had rubbed against the air suspension tank and grounded out. Tesla also listed a wiper module replacement.
+
+### May 24–June 12, 2024 — Pulling to the right at 100,880 miles
+
+I went in for an alignment because the car pulled right. Tesla found play in both rear integral links and an off-center front subframe. Replacing the links and centering the subframe helped, but they still couldn't get the left front camber or the right rear toe in spec.
+
+* **Rear.** Both integral links (`1027441-00-A`), the right toe link (`1021420-00-B`) and right upper link (`1027421-00-E`).
+* **Left front.** Hub (`1027170-00-C`), steering knuckle (`1027311-00-F`), upper control arm (`1027322-00-F`), lower fore and aft links (`1620341-00-B` and `1027351-00-E`) and air spring module (`1027361-25-E`).
+
+After those replacements, Tesla got all four wheels aligned and verified the fix on a test drive. The alignment itself was **$275**. With diagnosis, suspension work and tax, the bill came to **$5,158.45**. XCare approved $5,144.24 based on the estimate.
+
+The right Falcon Wing Door also had a panel gap and sometimes chimed on tight turns. Tesla confirmed the alignment was off and referred it to a body shop. No door work was done on this visit.
+
+### April 22, 2025 — Frunk stuck shut at 119,506 miles
+
+The dash said the frunk was open. I couldn't get it open even with the emergency release under the bumper. Mobile Service finally got it open and found that the cables between the release and latch were corroded and sticking. They replaced the hood latch release assembly (`1057991-00-F`). XCare declined the claim because of the corrosion.
+
+### July 18, 2025 — Wiper rubbing the hood at 122,340 miles
+
+The passenger wiper was rubbing hard enough to wear the paint off the arm. A failed pivot bearing let it lift into the hood. Tesla didn't sell the bearing separately, so Mobile Service replaced the arm and blade assembly (`1046670-00-C`).
+
+The part was $115. Of the $55.90 in labor, $43 was diagnosis and $12.90 was installation. XCare approved the full $181.16.
+
+### November 7–22, 2025 — Parking brake, front doors and alignment at 131,195 miles
+
+The parking brake screeched when I applied or released it. The motor in the left rear caliper wasn't releasing fully, so the pad dragged on the rotor. Tesla replaced the caliper (`1021252-00-G`).
+
+Both front doors were also having trouble popping open. Tesla retrofitted both sides with new latches, wiring, strikers and emergency release actuators (kit `1446159-00-C`).
+
+Tesla covered both rear toe links (`1021420-00-B`) under the parts warranty, but I still paid for the alignment. The second-row cup holder only needed a new piece of trim, but the new trim wouldn't fit the old cup holder. That turned into a $484.33 repair before tax.
+
+<div style="overflow-x: auto" markdown="1">
+
+| Work | Parts | Labor | Before tax |
+|:---|---:|---:|---:|
+| Both rear toe links | $0.00 | $0.00 | $0.00 |
+| Four-wheel alignment | $0.00 | $275.00 | $275.00 |
+| Mount and balance two front tires, including $5 disposal per tire | $10.00 | $70.00 | $80.00 |
+| 12-volt battery (`1046200-10-C`) | $175.00 | $79.20 | $254.20 |
+| Left parking brake caliper and two bolts | $502.38 | $123.20 | $625.58 |
+| Both front door latches | $385.00 | $580.80 | $965.80 |
+| Cup holder and door (`1086670-00-B`, `1086690-00-B`) | $273.13 | $211.20 | $484.33 |
+
+</div>
+
+XCare approved $1,644.42 toward the $2,845.40 bill and excluded the cosmetic cup holder damage.
+
+### April 9, 2026 — Same parking brake noise, other side at 141,250 miles
+
+This time the screech came from the right rear. Tesla replaced the right parking brake caliper (`1021250-00-G`) and verified the noise was gone. I also had both air filters changed.
+
+<div style="overflow-x: auto" markdown="1">
+
+| Work | Parts | Labor | Before tax |
+|:---|---:|---:|---:|
+| HEPA filter (`1045566-00-H`) | $318.47 | $39.60 | $358.07 |
+| Cabin filter (`1039042-00-B`) | $40.00 | $26.40 | $66.40 |
+| Right parking brake caliper, two bolts and test drive | $502.38 | $145.20 | $647.58 |
+
+</div>
+
+XCare approved $686.43 for the brake repair including tax. The filters were maintenance.
+
+### May 1, 2026 — Charge port and door at 142,208 miles
+
+The charge port door slowed down for about a week. Then it would either refuse to open or fly open and shut again. Mobile Service found that both the door and the port were failing.
+
+The door (`1038548-10-I`) was $160, the Gen 2 charge port (`1026041-00-S`) was $525.19 and the release cable (`1067677-00-C`) was $5.50. The port showed **$0.00 labor** because Tesla included that work in the **$276** door replacement labor. XCare approved the full $1,024.70.
+
+### October 9–14, 2026 — Front cabin heater at 146,685 miles
+
+I got a `GTW_w041` alert and the thermal test in Service Mode failed. Tesla found a failed coil inside the front PTC heater. They replaced the heater (`1060432-00-E`) and verified the heat worked again.
+
+The heater was $635. Diagnosis took 0.42 hours ($96.60) and replacement took 2.16 hours ($496.80). XCare approved the full $1,302.11.
+
+## Invoice totals
+
+Tesla billed **$11,832.63** across the seven visits below. The totals include tax and come **before any XCare reimbursement**. I've left out estimates and visits where I only have notes.
+
+<div style="overflow-x: auto" markdown="1">
+
+| Invoice date | Parts | Labor | Tax | Total |
+|:---|---:|---:|---:|---:|
+| Jun 12, 2024 | $2,867.46 | $1,999.00 | $291.99 | **$5,158.45** |
+| Apr 22, 2025 | $90.00 | $84.00 | $10.44 | **$184.44** |
+| Jul 18, 2025 | $115.00 | $55.90 | $10.26 | **$181.16** |
+| Nov 22, 2025 | $1,345.51 | $1,339.40 | $160.49 | **$2,845.40** |
+| Apr 9, 2026 | $860.85 | $211.20 | $64.32 | **$1,136.37** |
+| May 1, 2026 | $690.69 | $276.00 | $58.01 | **$1,024.70** |
+| Oct 14, 2026 | $635.00 | $593.40 | $73.71 | **$1,302.11** |
+| **7 visits** | **$6,604.51** | **$4,558.90** | **$669.22** | **$11,832.63** |
+
+</div>
