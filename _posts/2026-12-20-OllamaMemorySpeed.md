@@ -9,6 +9,8 @@ I had a $267.96 kit of DDR4 pulled up on Amazon and a pretty simple question for
 
 A few screenshots of Task Manager later, we had a much cheaper experiment to run. I already owned DDR4-2666. I'd been running it at **2133**.
 
+**Update (December 21, 2026)** — I’ve added links to both [PowerShell scripts and the setup instructions](https://github.com/felickz/scripts/tree/main/pwsh/AI/Ollama) so you can try these benchmarks on your own machine.
+
 ## How did I end up with 40 GB of RAM?
 
 I started with two 4 GB sticks of G.SKILL Ripjaws V. When I added two 16 GB sticks, I kept the original pair. Hey, another 8 GB! That filled all four slots on my MSI B350 Gaming Plus. The kit in my Amazon cart would have replaced the two 4 GB sticks and taken me to 64 GB.
@@ -97,6 +99,8 @@ Here's the cheat sheet I want handy when I open the model picker. **I start with
 The [VS Code variant](https://github.com/felickz/scripts/blob/main/pwsh/AI/Ollama/Modelfile.vscode) uses the same GPT-OSS weights with a different context setting. To check what's actually loaded, run `ollama ps` while the model is answering. The context number in the picker can be higher than what Ollama allocated.
 
 ## How we timed it
+
+For the RAM test, I ran [Ollama-Benchmark.ps1](https://github.com/felickz/scripts/blob/main/pwsh/AI/Ollama/Ollama-Benchmark.ps1) with `-Phase before` at 2133 and `-Phase after` once I’d rebooted at 2667. For the hockey prompt, I used [Compare-LocalModels.ps1](https://github.com/felickz/scripts/blob/main/pwsh/AI/Ollama/Compare-LocalModels.ps1) to run the same task across models.
 
 We used PowerShell against the [local Ollama API](https://docs.ollama.com/api/introduction) on Ollama 0.40.25 with NVIDIA driver 621.47. Each test had a warm-up followed by three timed runs. We used a 4,096-token context, temperature 0, seed 42 and the median generation rate. For the hockey prompt, thinking was set to low on GPT-OSS and off on Gemma.
 
