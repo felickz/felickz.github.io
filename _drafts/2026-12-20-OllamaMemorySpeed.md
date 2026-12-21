@@ -80,6 +80,22 @@ Those are graphics card readings only. The GPU was drawing quite a bit more powe
 
 Gemma 31B is the one I'd use to test faster RAM again. Only 39 of its 61 layers fit on my GPU, and Ollama logged about 7.1 GiB of host-side model buffers. Saving nearly 22 seconds per 1,000 tokens is something I'd notice.
 
+## Which local model should I use?
+
+Here's the cheat sheet I want handy when I open the model picker. **I start with GPT-OSS 20B for text, switch to Gemma 26B for screenshots, and save Gemma 31B for a second opinion.** I measured speed on this PC. These picks are my starting points for each job, and I haven't scored the models for accuracy.
+
+| What I'm doing | My first pick | Why I'd use it |
+|---|---|---|
+| Asking a general question or drafting an email | `gpt-oss:20b` | At 132 tokens/sec on the short test, I can ask follow-ups without much waiting. |
+| Looking up something current | `gpt-oss:20b` + a search tool | Let the tool fetch the sources and the model summarize them. The search query leaves my PC, so I keep private code out of it. |
+| Writing a function, debugging or adding tests | `gpt-oss:20b` | Fast enough to try a fix, read the test failure and try again. |
+| Reviewing tricky code or a security-sensitive change | `gemma4:31b` | At about 10 tokens/sec, I'd give it a focused diff and ask what assumptions I missed. I verify findings against the code, tests and vendor guidance. |
+| Running a coding agent in VS Code | `gpt-oss:20b-vscode` | My 64K variant leaves more room for files, tool calls and test output. All 25 layers still fit on my GPU in a short test. |
+| Running a fully local agent that reads screenshots | `gemma4:26b` | It accepts images and tool calls. For offline work I'd give it only local tools. |
+| Filling out a web form from a screenshot | `gemma4:26b` + browser automation | I'd use the model to identify fields, a browser tool to fill them in and a manual review before submitting. |
+
+The [VS Code variant](https://github.com/felickz/scripts/blob/main/pwsh/AI/Ollama/Modelfile.vscode) uses the same GPT-OSS weights with a different context setting. To check what's actually loaded, run `ollama ps` while the model is answering. The context number in the picker can be higher than what Ollama allocated.
+
 ## How we timed it
 
 We used PowerShell against the [local Ollama API](https://docs.ollama.com/api/introduction) on Ollama 0.40.25 with NVIDIA driver 621.47. Each test had a warm-up followed by three timed runs. We used a 4,096-token context, temperature 0, seed 42 and the median generation rate. For the hockey prompt, thinking was set to low on GPT-OSS and off on Gemma.
